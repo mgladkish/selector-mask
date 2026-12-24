@@ -1,0 +1,9 @@
+{
+  "strings": {
+    "Zephyrine Book Club": "Reference Book Club"
+  },
+  "substrings": {
+    "Zephyrine": "Reference",
+    "ZEPHYRINE": "REFERENCE"
+  }
+}

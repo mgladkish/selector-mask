@@ -1,0 +1,36 @@
+{
+  "solc": "0.8.28",
+  "settings": {
+    "original": {
+      "optimizer": {
+        "enabled": true,
+        "runs": 200
+      }
+    },
+    "masked": {
+      "optimizer": {
+        "enabled": true,
+        "runs": 200
+      }
+    }
+  },
+  "files": {
+    "interfaces/IZephyrineCatalog.sol": "interfaces/IReferenceCatalog.sol",
+    "ZephyrineBookClub.sol": "ReferenceBookClub.sol"
+  },
+  "identifiers": {
+    "IZephyrineCatalog": "IReferenceCatalog",
+    "ZephyrineBookClub": "ReferenceBookClub",
+    "ZephyrineLoanLimitReached": "ReferenceLoanLimitReached_02ht9pca",
+    "ZephyrineMemberJoined": "ReferenceMemberJoined",
+    "addZephyrineMember": "addReferenceMember_6hx48tba"
+  },
+  "strings": {
+    "Zephyrine Book Club": "Reference Book Club",
+    "Zephyrine: no copy left": "Reference: no copy left"
+  },
+  "mined": {
+    "ZephyrineLoanLimitReached(address,uint256)": "ReferenceLoanLimitReached_02ht9pca(address,uint256)",
+    "addZephyrineMember(address)": "addReferenceMember_6hx48tba(address)"
+  }
+}
